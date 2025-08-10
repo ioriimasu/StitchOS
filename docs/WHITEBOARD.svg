@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000">
+  <defs>
+    <style>
+      .bg { fill: #0b0f14; }
+      .panel { fill: #121821; stroke: #00ffd1; stroke-width: 2; rx: 16; ry: 16; }
+      .title { fill: #e6f1ff; font-size: 26px; font-family: Arial, Helvetica, sans-serif; }
+      .body { fill: #9fb3c8; font-size: 18px; font-family: Arial, Helvetica, sans-serif; }
+      .link { fill: #64ffda; font-size: 18px; text-decoration: underline; }
+      .tag { fill: #0b0f14; stroke: #64ffda; stroke-width: 1.5; rx: 12; ry: 12; }
+      .tagtext { fill: #64ffda; font-size: 14px; font-family: Arial, Helvetica, sans-serif; }
+      .connector { stroke: #00ffd1; stroke-width: 1.5; fill: none; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="1000" class="bg" />
+
+  <!-- Header -->
+  <text x="60" y="80" class="title">StitchOS – Weaving Intelligence Into Every Thread</text>
+
+  <!-- Panels -->
+  <rect x="60" y="120" width="420" height="230" class="panel" />
+  <text x="80" y="155" class="title">Company & Equity</text>
+  <text x="80" y="190" class="body">Pvt Ltd (BD) • HQ: Chattogram</text>
+  <text x="80" y="215" class="body">Equity: Founders 30% • Investors 55% • ESOP 15%</text>
+  <a href="../legal/Company_Structure_and_CoFounder_Agreement.md">
+    <text x="80" y="255" class="link">Open Agreement →</text>
+  </a>
+
+  <rect x="520" y="120" width="480" height="230" class="panel" />
+  <text x="540" y="155" class="title">Governance & Board</text>
+  <text x="540" y="190" class="body">Tech Innovation Board (5): 2 Founders • 2 Investors • 1 Independent</text>
+  <text x="540" y="215" class="body">Voting: Weighted by shares; 75% for strategic decisions</text>
+  <a href="./PROJECT_MAP.md#governance--board">
+    <text x="540" y="255" class="link">Open Governance Notes →</text>
+  </a>
+
+  <rect x="1040" y="120" width="500" height="230" class="panel" />
+  <text x="1060" y="155" class="title">Finance & Break-even</text>
+  <text x="1060" y="190" class="body">Uploaded CSVs + Pricing Simulation</text>
+  <a href="../finance/StitchOS_5-Year_Financial_Projections.csv">
+    <text x="1060" y="220" class="link">5-Year Projections CSV →</text>
+  </a>
+  <a href="../finance/Updated_Cashflow_Timeline__With_Pricing_Changes_.csv">
+    <text x="1060" y="250" class="link">Updated Cashflow Timeline CSV →</text>
+  </a>
+
+  <rect x="60" y="380" width="720" height="250" class="panel" />
+  <text x="80" y="415" class="title">Founders & Roles</text>
+  <text x="80" y="450" class="body">Product Architect – Mohammed Anwar Chowdhury</text>
+  <text x="80" y="475" class="body">Platform Architect – Syed Imam</text>
+  <a href="./PROJECT_MAP.md#founders--roles">
+    <text x="80" y="515" class="link">Open Roles & Responsibilities →</text>
+  </a>
+
+  <rect x="820" y="380" width="720" height="250" class="panel" />
+  <text x="840" y="415" class="title">Investor Portfolio</text>
+  <a href="../finance/StitchOS_Investor_Portfolio.pdf">
+    <text x="840" y="450" class="link">Open Investor Portfolio PDF →</text>
+  </a>
+  <a href="./PROJECT_MAP.md#investor-roi--exit">
+    <text x="840" y="480" class="link">ROI & Exit Notes →</text>
+  </a>
+
+  <!-- Tags -->
+  <rect x="60" y="660" width="160" height="36" class="tag" />
+  <text x="75" y="684" class="tagtext">SaaS + IoT</text>
+
+  <rect x="230" y="660" width="170" height="36" class="tag" />
+  <text x="245" y="684" class="tagtext">BDT | USD</text>
+
+  <rect x="410" y="660" width="210" height="36" class="tag" />
+  <text x="425" y="684" class="tagtext">Break-even Month 40</text>
+
+  <!-- Connectors -->
+  <path d="M480,235 C520,260 520,260 520,260" class="connector"/>
+  <path d="M1000,235 C1040,260 1040,260 1040,260" class="connector"/>
+
+</svg>

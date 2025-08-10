@@ -1,0 +1,10 @@
+{
+  "name": "StitchOS Dark Weave",
+  "background": "#0b0f14",
+  "panel": "#121821",
+  "accent_primary": "#00ffd1",
+  "accent_secondary": "#64ffda",
+  "text_primary": "#e6f1ff",
+  "text_secondary": "#9fb3c8",
+  "grid": true
+}
